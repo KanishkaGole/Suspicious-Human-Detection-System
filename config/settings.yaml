@@ -1,0 +1,47 @@
+# Video Processing
+video:
+  input_size: [1920, 1080]
+  fps: 30
+  batch_size: 1
+
+# Detection
+detection:
+  model: "yolov8n.pt"
+  confidence_threshold: 0.75
+  device: "cuda"  # or "cpu"
+
+# Face Recognition
+face:
+  detector: "cascade"
+  recognition_model: "simple"
+  database_path: "data/face_database"
+  similarity_threshold: 0.90
+  min_face_size: [40, 40]
+  min_neighbors: 6
+
+# Tracking
+tracking:
+  max_age: 30
+  min_hits: 3
+  iou_threshold: 0.3
+  max_cosine_distance: 0.3
+
+# Behavior Analysis
+behavior:
+  min_speed: 2.0  # pixels/frame
+  max_speed: 50.0  # pixels/frame
+  loitering_frames: 50
+  loitering_threshold: 5.0
+  direction_threshold: 45.0  # degrees
+
+# Alerts
+alerts:
+  enable_sound: true
+  unknown_face_sound: "assets/unknown_face.wav"
+  zone_breach_sound: "assets/zone_breach.wav"
+
+# Logging
+logging:
+  level: "INFO"
+  output_dir: "logs"
+  anonymize: false 

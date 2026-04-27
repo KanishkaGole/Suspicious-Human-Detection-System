@@ -1,0 +1,23 @@
+# Core ML and Computer Vision
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0  # YOLOv8
+insightface>=0.7.3
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Tracking
+lap>=0.4.0  # Linear Assignment Problem solver
+filterpy>=1.4.5  # Kalman filter implementation
+
+# Geometry and Data Processing
+shapely>=2.0.0
+faiss-cpu>=1.7.2  # Using CPU version instead of GPU
+
+# Audio and UI
+pygame>=2.5.0
+PyYAML>=6.0.0
+
+# Utilities
+tqdm>=4.65.0
+pillow>=10.0.0 
