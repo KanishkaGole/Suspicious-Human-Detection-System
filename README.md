@@ -80,6 +80,8 @@ docker run --device /dev/video0 suspicious-human-detection
 ## 👤 Contributors
 
 - **Kanishka Gole** - [GitHub Profile](https://github.com/KanishkaGole)
+- **Disha Gaonkar**
+- **Jhilik Biswas**
 
 ## 📄 License
 
